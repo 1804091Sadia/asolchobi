@@ -1,0 +1,37 @@
+{
+  "name": "asolchobi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AsolChobi (আসল ছবি) — check a viral photo before you share it: AI labels, editing traces, old-photo dates and where else it appears. Free, private, in Bangla and English.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "cap:sync": "vite build --mode app && cap sync android",
+    "build:api": "rolldown server/inspect.ts --file api/inspect.js --format esm --platform node && rolldown server/fetch.ts --file api/fetch.js --format esm --platform node",
+    "samples": "py -3.13 scripts/make_samples.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/clipboard": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3",
+    "@fontsource/hind-siliguri": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "typescript": "~5.9",
+    "vite": "^8.4.6"
+  }
+}

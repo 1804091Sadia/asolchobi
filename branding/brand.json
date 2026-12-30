@@ -1,0 +1,149 @@
+{
+  "dir": "F:/Project/AsolChobi",
+  "slug": "asolchobi",
+  "name_en": "AsolChobi",
+  "name_bn": "আসল ছবি",
+  "package": "com.sadianova.asolchobi",
+  "description": "AsolChobi (আসল ছবি) — check a viral photo before you share it: AI labels, editing traces, old-photo dates and where else it appears. Free, private, in Bangla and English.",
+  "share_label_en": "Check with AsolChobi",
+  "share_label_bn": "আসল ছবি দিয়ে যাচাই",
+  "share_mimes": [
+    "image/*",
+    "text/plain"
+  ],
+  "permissions": [],
+  "functions": [
+    "inspect.js",
+    "fetch.ts"
+  ],
+  "deps": {},
+  "bg_light": "#F3F8F7",
+  "bg_dark": "#0B1413",
+  "brand": "#0F7A6C",
+  "brand_dark": "#0A5249",
+  "brand_light": "#1FB39E",
+  "gradient": [
+    "#1FB39E",
+    "#0A5249"
+  ],
+  "theme_color": "#0F7A6C",
+  "light": {
+    "bg": "#F3F8F7",
+    "surface": "#FFFFFF",
+    "surface-2": "#EAF3F1",
+    "border": "#D4E4E0",
+    "text": "#0F201D",
+    "muted": "#4D6561",
+    "faint": "#82A09A",
+    "brand": "#0F7A6C",
+    "brand-strong": "#0A6156",
+    "brand-soft": "#DFF1ED",
+    "on-brand": "#FFFFFF",
+    "ok": "#13824F",
+    "ok-soft": "#E3F4EA",
+    "ok-border": "#B4DCC5",
+    "warn": "#B45F06",
+    "warn-soft": "#FFF2E0",
+    "warn-border": "#F2D2A9",
+    "danger": "#C62833",
+    "danger-soft": "#FDECEE",
+    "danger-border": "#F3C0C4",
+    "accent": "#C77C00",
+    "accent-soft": "#FFF5DC",
+    "ai": "#7438C9",
+    "ai-soft": "#F2EAFD",
+    "ai-border": "#D9C5F6",
+    "info": "#2563A8",
+    "info-soft": "#E7F0FB",
+    "info-border": "#BFD5F0",
+    "mark": "rgba(229, 148, 0, 0.22)",
+    "code-bg": "#EFF5F4",
+    "checker": "#E4ECEA"
+  },
+  "dark": {
+    "bg": "#0B1413",
+    "surface": "#121D1B",
+    "surface-2": "#182624",
+    "border": "#253834",
+    "text": "#E3F0ED",
+    "muted": "#9DB7B1",
+    "faint": "#6C8A84",
+    "brand": "#3CC9B1",
+    "brand-strong": "#7FE0CF",
+    "brand-soft": "#0F2E29",
+    "on-brand": "#062320",
+    "ok": "#3CCB8A",
+    "ok-soft": "#0F291D",
+    "ok-border": "#1F4A35",
+    "warn": "#FFAE5C",
+    "warn-soft": "#2C1F10",
+    "warn-border": "#5A3B19",
+    "danger": "#FF6B75",
+    "danger-soft": "#2D1517",
+    "danger-border": "#5B252A",
+    "accent": "#FFC24D",
+    "accent-soft": "#2B2310",
+    "ai": "#B892FF",
+    "ai-soft": "#221A38",
+    "ai-border": "#41316A",
+    "info": "#7DB4F5",
+    "info-soft": "#12233A",
+    "info-border": "#26446A",
+    "mark": "rgba(255, 194, 77, 0.22)",
+    "code-bg": "#0F1917",
+    "checker": "#1A2725"
+  },
+  "logo": [
+    {
+      "d": "M12.00 8.00H40.00A8 8 0 0 1 48.00 16.00V40.00A8 8 0 0 1 40.00 48.00H12.00A8 8 0 0 1 4.00 40.00V16.00A8 8 0 0 1 12.00 8.00z",
+      "web": "gradient",
+      "icon": "#FFFFFF",
+      "splash": "#0F7A6C"
+    },
+    {
+      "d": "M17.00 16.30a4.2 4.2 0 1 1 0 8.4a4.2 4.2 0 1 1 0 -8.4zM9.5 42.5L20.5 28.5L27.5 35.5L34 27L42.5 42.5z",
+      "web": "#FFFFFF",
+      "icon": "#0F7A6C",
+      "splash": "#FFFFFF",
+      "mono": false
+    },
+    {
+      "d": "M46.00 32.00a13 13 0 1 1 0 26a13 13 0 1 1 0 -26z",
+      "web": "#F5A524",
+      "icon": "#F5A524",
+      "splash": "#F5A524"
+    },
+    {
+      "d": "M38.16 47.11L42.56 51.61A2.3 2.3 0 0 0 45.84 48.39L41.44 43.89A2.3 2.3 0 0 0 38.16 47.11zM45.99 51.44L54.19 41.24A2.3 2.3 0 0 0 50.61 38.36L42.41 48.56A2.3 2.3 0 0 0 45.99 51.44z",
+      "web": "#0A3B35",
+      "icon": "#0A3B35",
+      "splash": "#0A3B35",
+      "mono": false
+    }
+  ],
+  "og": {
+    "title": "আসল ছবি",
+    "subtitle": "AsolChobi",
+    "lines": [
+      "ছবিটা আসল, এআই-বানানো, না পুরনো? শেয়ার করার আগে দেখুন",
+      "Checks photos for AI labels, edits and old-photo clues"
+    ],
+    "pills": [
+      "Private · Free",
+      "বাংলা + English"
+    ]
+  },
+  "topics": [
+    "image-forensics",
+    "c2pa",
+    "content-credentials",
+    "ai-generated-images",
+    "misinformation",
+    "exif",
+    "bangla",
+    "react",
+    "vite",
+    "capacitor"
+  ],
+  "homepage": "https://asolchobi.vercel.app"
+}

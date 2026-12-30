@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AsolChobi · Is this photo real?</title>
+    <meta name="description" content="AsolChobi (আসল ছবি) checks a viral photo before you share it: AI labels (C2PA, IPTC), AI generator settings, editing traces, old dates, location, and where else the photo appears. Free, private, in Bangla and English." />
+    <meta name="theme-color" content="#F3F8F7" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="AsolChobi" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AsolChobi (আসল ছবি): is this photo real?" />
+    <meta property="og:description" content="Finds AI labels, editing traces and old dates hidden inside a photo file, then helps you find where else it appears. Private, free, Bangla + English." />
+    <meta property="og:image" content="https://asolchobi.vercel.app/icons/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var th = JSON.parse(localStorage.getItem('asolchobi.theme') || 'null');
+        if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>AsolChobi needs JavaScript. / আসল ছবি চালাতে জাভাস্ক্রিপ্ট প্রয়োজন।</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

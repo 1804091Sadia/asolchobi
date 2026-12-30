@@ -1,0 +1,30 @@
+{
+  "name": "AsolChobi (আসল ছবি): is this photo real?",
+  "short_name": "AsolChobi",
+  "description": "Check a viral photo before you share it: AI labels, editing traces, old dates and where else it appears. Private, in Bangla and English.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F8F7",
+  "theme_color": "#0F7A6C",
+  "lang": "bn",
+  "dir": "auto",
+  "categories": ["news", "utilities", "photo"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "shortcuts": [
+    { "name": "How to check a viral photo", "short_name": "Learn", "url": "/?tab=learn", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Free API", "short_name": "API", "url": "/?tab=api", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
