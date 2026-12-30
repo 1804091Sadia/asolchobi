@@ -5,7 +5,7 @@
 //   POST /api/fetch { url } -> the image bytes
 //     headers: X-Image-Url, X-Page-Url (if a page), X-File-Name
 //
-// Nothing is stored or logged. Only the app's own origins may call it.
+// Nothing is stored or logged. Browsers may call it only from the app's own origins.
 
 import { errorCode, fetchImage, jsonBody, limited, type Req, type Res } from './net.ts';
 
@@ -14,10 +14,11 @@ const ORIGINS = [/^https:\/\/asolchobi\.vercel\.app$/, /^https:\/\/asolchobi-[\w
 
 export default async function handler(req: Req, res: Res) {
   const origin = String(req.headers.origin ?? '');
-  if (ORIGINS.some((r) => r.test(origin))) {
-    res.setHeader('Access-Control-Allow-Origin', origin);
-    res.setHeader('Vary', 'Origin');
-  }
+  const allowed = ORIGINS.some((r) => r.test(origin));
+  res.setHeader('Vary', 'Origin');
+  if (allowed) res.setHeader('Access-Control-Allow-Origin', origin);
+  // other websites can't use this as a free image proxy (their pages could not read it anyway)
+  if (origin && !allowed) return res.status(403).json({ error: 'origin' });
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'content-type');
   res.setHeader('Access-Control-Expose-Headers', 'X-Image-Url, X-Page-Url, X-File-Name');

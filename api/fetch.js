@@ -227,10 +227,10 @@ const ORIGINS = [
 ];
 async function handler(req, res) {
 	const origin = String(req.headers.origin ?? "");
-	if (ORIGINS.some((r) => r.test(origin))) {
-		res.setHeader("Access-Control-Allow-Origin", origin);
-		res.setHeader("Vary", "Origin");
-	}
+	const allowed = ORIGINS.some((r) => r.test(origin));
+	res.setHeader("Vary", "Origin");
+	if (allowed) res.setHeader("Access-Control-Allow-Origin", origin);
+	if (origin && !allowed) return res.status(403).json({ error: "origin" });
 	res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
 	res.setHeader("Access-Control-Allow-Headers", "content-type");
 	res.setHeader("Access-Control-Expose-Headers", "X-Image-Url, X-Page-Url, X-File-Name");
